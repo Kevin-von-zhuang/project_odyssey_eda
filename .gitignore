@@ -1,0 +1,25 @@
+# 数据文件
+data/
+*.csv
+*.xlsx
+*.json
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
